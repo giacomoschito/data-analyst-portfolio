@@ -1,5 +1,10 @@
 # 📊 Sales Dashboard — Direct Sales Network Case Study
 
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-FFC107?style=for-the-badge)
+![Power Query](https://img.shields.io/badge/Power_Query-217346?style=for-the-badge)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+
 ## Power BI · DAX · Power Query · Data Modeling
 
 Dashboard analitica multi-pagina costruita per analizzare le performance commerciali 
@@ -16,6 +21,22 @@ di una rete vendita italiana di ~900 consulenti su 110 province.
 
 Trasformare un dataset SAP grezzo (5 fogli Excel, 1.700+ righe transazionali) in 
 uno strumento di lettura strategico capace di rispondere a 4 domande di business:
+
+## 📸 Anteprima
+
+### 📈 Overview — Vista esecutiva
+![Overview](01_Overview.png)
+
+### 🗺️ Analisi Geografica — Distribuzione territoriale
+![Geografia](02_Geografia.png)
+
+### 👥 Performance Rate — Salute della rete
+![Performance Rate](03_PerformanceRate.png)
+
+### 🛒 Mix Vendita — Cosa vendiamo
+![Mix Vendita](04_MixVendita.png)
+
+---
 
 1. **Come va il business?** (Executive Overview)
 2. **Dove si vende?** (Analisi Geografica)
